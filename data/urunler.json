@@ -14,7 +14,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T08:02:26+00:00",
-      "son_kontrol": "2026-11-29T05:02:08+00:00",
+      "son_kontrol": "2026-12-01T10:46:55+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -35,7 +35,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:52+00:00",
-      "son_kontrol": "2026-11-29T05:02:09+00:00",
+      "son_kontrol": "2026-12-01T10:46:56+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -60,7 +60,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:53+00:00",
-      "son_kontrol": "2026-11-29T05:02:10+00:00",
+      "son_kontrol": "2026-12-01T10:46:56+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -81,7 +81,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:53+00:00",
-      "son_kontrol": "2026-11-29T05:02:11+00:00",
+      "son_kontrol": "2026-12-01T10:46:57+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -102,7 +102,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:54+00:00",
-      "son_kontrol": "2026-11-29T05:02:12+00:00",
+      "son_kontrol": "2026-12-01T10:46:57+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -116,14 +116,14 @@
       "url": "https://www.trendyol.com/hyman/erkek-polo-yaka-orme-oversize-kazak-p-857885759",
       "baslik": "HYMAN Erkek Polo Yaka Örme Oversize Kazak",
       "para": "TRY",
-      "fiyat": 899.9,
+      "fiyat": 833.8,
       "ilk_fiyat": 704.82,
       "en_dusuk": 634.34,
       "stokta": true,
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:40:25+00:00",
-      "son_kontrol": "2026-11-29T05:02:12+00:00",
+      "son_kontrol": "2026-12-01T10:46:58+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -149,6 +149,10 @@
         [
           "2026-11-29T05:02:12+00:00",
           899.9
+        ],
+        [
+          "2026-12-01T10:46:58+00:00",
+          833.8
         ]
       ]
     }
