@@ -14,7 +14,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T08:02:26+00:00",
-      "son_kontrol": "2026-12-06T03:58:01+00:00",
+      "son_kontrol": "2026-12-07T16:50:40+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -39,7 +39,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:52+00:00",
-      "son_kontrol": "2026-12-06T03:58:02+00:00",
+      "son_kontrol": "2026-12-07T16:50:40+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -64,7 +64,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:53+00:00",
-      "son_kontrol": "2026-12-06T03:58:02+00:00",
+      "son_kontrol": "2026-12-07T16:50:41+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -85,7 +85,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:53+00:00",
-      "son_kontrol": "2026-12-06T03:58:03+00:00",
+      "son_kontrol": "2026-12-07T16:50:41+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -106,7 +106,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:54+00:00",
-      "son_kontrol": "2026-12-06T03:58:04+00:00",
+      "son_kontrol": "2026-12-07T16:50:42+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -127,7 +127,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:40:25+00:00",
-      "son_kontrol": "2026-12-06T03:58:05+00:00",
+      "son_kontrol": "2026-12-07T16:50:43+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -161,5 +161,5 @@
       ]
     }
   ],
-  "ntfy_since": "wcUfVSRqAbDf"
+  "ntfy_since": "Ylx5H74d7zov"
 }
