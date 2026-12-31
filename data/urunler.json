@@ -14,8 +14,8 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T08:02:26+00:00",
-      "son_kontrol": "2026-12-31T11:59:00+00:00",
-      "hata_sayisi": 1,
+      "son_kontrol": "2026-12-31T12:03:23+00:00",
+      "hata_sayisi": 0,
       "gecmis": [
         [
           "2026-11-24T08:02:26+00:00",
@@ -39,7 +39,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:52+00:00",
-      "son_kontrol": "2026-12-31T11:59:00+00:00",
+      "son_kontrol": "2026-12-31T12:03:24+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -64,7 +64,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:53+00:00",
-      "son_kontrol": "2026-12-31T11:59:02+00:00",
+      "son_kontrol": "2026-12-31T12:03:26+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -85,7 +85,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:53+00:00",
-      "son_kontrol": "2026-12-31T11:59:03+00:00",
+      "son_kontrol": "2026-12-31T12:03:27+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -106,7 +106,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:03:54+00:00",
-      "son_kontrol": "2026-12-31T11:59:04+00:00",
+      "son_kontrol": "2026-12-31T12:03:28+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -127,7 +127,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:40:25+00:00",
-      "son_kontrol": "2026-12-31T11:59:05+00:00",
+      "son_kontrol": "2026-12-31T12:03:29+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
